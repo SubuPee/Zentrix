@@ -48,3 +48,9 @@ Use the coupon code `ZEN10` to try a discount.
 - TypeScript
 - React
 - Tailwind CSS
+
+## Demo mode
+
+On Vercel, while `BLOOM_API_URL` isn't set, the site runs as a demo: `src/lib/demo.ts` answers from `src/lib/demo-data.json`.
+Browsing, the bag, coupons and delivery prices work; orders, accounts and messages don't. Set `BLOOM_API_URL` in the
+Vercel project and redeploy to use the real backend.

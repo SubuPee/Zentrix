@@ -1,0 +1,1436 @@
+{
+ "/bootstrap": {
+  "flashSales": [],
+  "categories": [
+   {
+    "id": 1,
+    "name": "Women",
+    "slug": "women",
+    "img": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22700%22%20height%3D%22700%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23ece8e4%22%2F%3E%3C%2Fsvg%3E",
+    "seoTitle": null,
+    "seoDesc": null,
+    "subs": [
+     {
+      "name": "Knitwear",
+      "slug": "knitwear",
+      "img": null
+     },
+     {
+      "name": "Dresses",
+      "slug": "dresses",
+      "img": null
+     },
+     {
+      "name": "Jackets",
+      "slug": "jackets",
+      "img": null
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "name": "Men",
+    "slug": "men",
+    "img": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22700%22%20height%3D%22700%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23ece8e4%22%2F%3E%3C%2Fsvg%3E",
+    "seoTitle": null,
+    "seoDesc": null,
+    "subs": [
+     {
+      "name": "Jackets",
+      "slug": "jackets",
+      "img": null
+     },
+     {
+      "name": "Bottoms",
+      "slug": "bottoms",
+      "img": null
+     }
+    ]
+   }
+  ],
+  "brands": [
+   {
+    "id": 1,
+    "name": "Nordwell",
+    "slug": "nordwell",
+    "about": "Knitwear and coats made for slow winters.",
+    "since": "2026",
+    "logo": null,
+    "hue": 67
+   },
+   {
+    "id": 2,
+    "name": "Urbane",
+    "slug": "urbane",
+    "about": "Hard-wearing utility pieces for the city.",
+    "since": "2026",
+    "logo": null,
+    "hue": 134
+   },
+   {
+    "id": 3,
+    "name": "Solace",
+    "slug": "solace",
+    "about": "Easy dresses and denim in natural fibres.",
+    "since": "2026",
+    "logo": null,
+    "hue": 201
+   }
+  ],
+  "products": [
+   {
+    "id": 1,
+    "name": "Cloud Oversized Knit",
+    "slug": "cloud-knit",
+    "taxRate": 5,
+    "cat": "Women",
+    "catSlug": "women",
+    "sub": "Knitwear",
+    "subSlug": "knitwear",
+    "brand": "Nordwell",
+    "brandSlug": "nordwell",
+    "sku": "ZX-001-01",
+    "price": 2499,
+    "mrp": 3999,
+    "badge": null,
+    "featured": false,
+    "flash": null,
+    "catSlugs": [
+     "women",
+     "women-knitwear"
+    ],
+    "seoTitle": null,
+    "seoDesc": null,
+    "rating": 0,
+    "reviews": 0,
+    "stock": 39,
+    "sold": 1,
+    "createdAt": 1794727758797,
+    "img": "/demo/p1.jpg",
+    "gallery": [
+     "/demo/p1.jpg",
+     "/demo/p5.jpg",
+     "/demo/p3.jpg"
+    ],
+    "videos": [],
+    "colors": [
+     "Cream",
+     "Sand"
+    ],
+    "sizes": [
+     "XS",
+     "S",
+     "M",
+     "L",
+     "XL"
+    ],
+    "specs": [
+     [
+      "Material",
+      "Wool blend"
+     ],
+     [
+      "Care",
+      "Gentle machine wash cold, dry flat"
+     ]
+    ],
+    "desc": "A soft, roomy knit with dropped shoulders. Easy to layer over a tee, warm enough to wear on its own.",
+    "variants": [
+     {
+      "id": 1,
+      "sku": "ZX-001-01",
+      "color": "Cream",
+      "swatch": "oklch(0.94 0.03 85)",
+      "size": "XS",
+      "price": 2499,
+      "stock": 3
+     },
+     {
+      "id": 2,
+      "sku": "ZX-001-02",
+      "color": "Cream",
+      "swatch": "oklch(0.94 0.03 85)",
+      "size": "S",
+      "price": 2499,
+      "stock": 4
+     },
+     {
+      "id": 3,
+      "sku": "ZX-001-03",
+      "color": "Cream",
+      "swatch": "oklch(0.94 0.03 85)",
+      "size": "M",
+      "price": 2499,
+      "stock": 4
+     },
+     {
+      "id": 4,
+      "sku": "ZX-001-04",
+      "color": "Cream",
+      "swatch": "oklch(0.94 0.03 85)",
+      "size": "L",
+      "price": 2499,
+      "stock": 4
+     },
+     {
+      "id": 5,
+      "sku": "ZX-001-05",
+      "color": "Cream",
+      "swatch": "oklch(0.94 0.03 85)",
+      "size": "XL",
+      "price": 2499,
+      "stock": 4
+     },
+     {
+      "id": 6,
+      "sku": "ZX-001-06",
+      "color": "Sand",
+      "swatch": "oklch(0.8 0.05 70)",
+      "size": "XS",
+      "price": 2499,
+      "stock": 4
+     },
+     {
+      "id": 7,
+      "sku": "ZX-001-07",
+      "color": "Sand",
+      "swatch": "oklch(0.8 0.05 70)",
+      "size": "S",
+      "price": 2499,
+      "stock": 4
+     },
+     {
+      "id": 8,
+      "sku": "ZX-001-08",
+      "color": "Sand",
+      "swatch": "oklch(0.8 0.05 70)",
+      "size": "M",
+      "price": 2499,
+      "stock": 4
+     },
+     {
+      "id": 9,
+      "sku": "ZX-001-09",
+      "color": "Sand",
+      "swatch": "oklch(0.8 0.05 70)",
+      "size": "L",
+      "price": 2499,
+      "stock": 4
+     },
+     {
+      "id": 10,
+      "sku": "ZX-001-10",
+      "color": "Sand",
+      "swatch": "oklch(0.8 0.05 70)",
+      "size": "XL",
+      "price": 2499,
+      "stock": 4
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "name": "Noir Utility Bomber",
+    "slug": "noir-bomber",
+    "taxRate": 18,
+    "cat": "Men",
+    "catSlug": "men",
+    "sub": "Jackets",
+    "subSlug": "jackets",
+    "brand": "Urbane",
+    "brandSlug": "urbane",
+    "sku": "ZX-002-01",
+    "price": 3799,
+    "mrp": 5499,
+    "badge": null,
+    "featured": false,
+    "flash": null,
+    "catSlugs": [
+     "men",
+     "men-jackets"
+    ],
+    "seoTitle": null,
+    "seoDesc": null,
+    "rating": 0,
+    "reviews": 0,
+    "stock": 119,
+    "sold": 1,
+    "createdAt": 1794468558818,
+    "img": "/demo/p2.jpg",
+    "gallery": [
+     "/demo/p2.jpg",
+     "/demo/p6.jpg",
+     "/demo/p4.jpg"
+    ],
+    "videos": [],
+    "colors": [
+     "Black",
+     "Olive"
+    ],
+    "sizes": [
+     "XS",
+     "S",
+     "M",
+     "L",
+     "XL"
+    ],
+    "specs": [
+     [
+      "Material",
+      "Nylon shell, cotton lining"
+     ],
+     [
+      "Care",
+      "Gentle machine wash cold, dry flat"
+     ]
+    ],
+    "desc": "A clean bomber with zip pockets and a ribbed hem, cut to sit just below the waist.",
+    "variants": [
+     {
+      "id": 11,
+      "sku": "ZX-002-01",
+      "color": "Black",
+      "swatch": "oklch(0.2 0 0)",
+      "size": "XS",
+      "price": 3799,
+      "stock": 11
+     },
+     {
+      "id": 12,
+      "sku": "ZX-002-02",
+      "color": "Black",
+      "swatch": "oklch(0.2 0 0)",
+      "size": "S",
+      "price": 3799,
+      "stock": 12
+     },
+     {
+      "id": 13,
+      "sku": "ZX-002-03",
+      "color": "Black",
+      "swatch": "oklch(0.2 0 0)",
+      "size": "M",
+      "price": 3799,
+      "stock": 12
+     },
+     {
+      "id": 14,
+      "sku": "ZX-002-04",
+      "color": "Black",
+      "swatch": "oklch(0.2 0 0)",
+      "size": "L",
+      "price": 3799,
+      "stock": 12
+     },
+     {
+      "id": 15,
+      "sku": "ZX-002-05",
+      "color": "Black",
+      "swatch": "oklch(0.2 0 0)",
+      "size": "XL",
+      "price": 3799,
+      "stock": 12
+     },
+     {
+      "id": 16,
+      "sku": "ZX-002-06",
+      "color": "Olive",
+      "swatch": "oklch(0.45 0.06 120)",
+      "size": "XS",
+      "price": 3799,
+      "stock": 12
+     },
+     {
+      "id": 17,
+      "sku": "ZX-002-07",
+      "color": "Olive",
+      "swatch": "oklch(0.45 0.06 120)",
+      "size": "S",
+      "price": 3799,
+      "stock": 12
+     },
+     {
+      "id": 18,
+      "sku": "ZX-002-08",
+      "color": "Olive",
+      "swatch": "oklch(0.45 0.06 120)",
+      "size": "M",
+      "price": 3799,
+      "stock": 12
+     },
+     {
+      "id": 19,
+      "sku": "ZX-002-09",
+      "color": "Olive",
+      "swatch": "oklch(0.45 0.06 120)",
+      "size": "L",
+      "price": 3799,
+      "stock": 12
+     },
+     {
+      "id": 20,
+      "sku": "ZX-002-10",
+      "color": "Olive",
+      "swatch": "oklch(0.45 0.06 120)",
+      "size": "XL",
+      "price": 3799,
+      "stock": 12
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "name": "Ember Linen Dress",
+    "slug": "ember-dress",
+    "taxRate": 5,
+    "cat": "Women",
+    "catSlug": "women",
+    "sub": "Dresses",
+    "subSlug": "dresses",
+    "brand": "Solace",
+    "brandSlug": "solace",
+    "sku": "ZX-003-01",
+    "price": 1999,
+    "mrp": 2999,
+    "badge": null,
+    "featured": false,
+    "flash": null,
+    "catSlugs": [
+     "women",
+     "women-dresses"
+    ],
+    "seoTitle": null,
+    "seoDesc": null,
+    "rating": 0,
+    "reviews": 0,
+    "stock": 30,
+    "sold": 1,
+    "createdAt": 1794209358833,
+    "img": "/demo/p3.jpg",
+    "gallery": [
+     "/demo/p3.jpg",
+     "/demo/p1.jpg",
+     "/demo/p5.jpg"
+    ],
+    "videos": [],
+    "colors": [
+     "Rust",
+     "Cream"
+    ],
+    "sizes": [
+     "XS",
+     "S",
+     "M",
+     "L",
+     "XL"
+    ],
+    "specs": [
+     [
+      "Material",
+      "Linen"
+     ],
+     [
+      "Care",
+      "Gentle machine wash cold, dry flat"
+     ]
+    ],
+    "desc": "A light linen dress with a loose waist and side pockets. It softens with every wash.",
+    "variants": [
+     {
+      "id": 21,
+      "sku": "ZX-003-01",
+      "color": "Rust",
+      "swatch": "oklch(0.58 0.15 40)",
+      "size": "XS",
+      "price": 1999,
+      "stock": 3
+     },
+     {
+      "id": 22,
+      "sku": "ZX-003-02",
+      "color": "Rust",
+      "swatch": "oklch(0.58 0.15 40)",
+      "size": "S",
+      "price": 1999,
+      "stock": 3
+     },
+     {
+      "id": 23,
+      "sku": "ZX-003-03",
+      "color": "Rust",
+      "swatch": "oklch(0.58 0.15 40)",
+      "size": "M",
+      "price": 1999,
+      "stock": 3
+     },
+     {
+      "id": 24,
+      "sku": "ZX-003-04",
+      "color": "Rust",
+      "swatch": "oklch(0.58 0.15 40)",
+      "size": "L",
+      "price": 1999,
+      "stock": 3
+     },
+     {
+      "id": 25,
+      "sku": "ZX-003-05",
+      "color": "Rust",
+      "swatch": "oklch(0.58 0.15 40)",
+      "size": "XL",
+      "price": 1999,
+      "stock": 3
+     },
+     {
+      "id": 26,
+      "sku": "ZX-003-06",
+      "color": "Cream",
+      "swatch": "oklch(0.94 0.03 85)",
+      "size": "XS",
+      "price": 1999,
+      "stock": 3
+     },
+     {
+      "id": 27,
+      "sku": "ZX-003-07",
+      "color": "Cream",
+      "swatch": "oklch(0.94 0.03 85)",
+      "size": "S",
+      "price": 1999,
+      "stock": 3
+     },
+     {
+      "id": 28,
+      "sku": "ZX-003-08",
+      "color": "Cream",
+      "swatch": "oklch(0.94 0.03 85)",
+      "size": "M",
+      "price": 1999,
+      "stock": 3
+     },
+     {
+      "id": 29,
+      "sku": "ZX-003-09",
+      "color": "Cream",
+      "swatch": "oklch(0.94 0.03 85)",
+      "size": "L",
+      "price": 1999,
+      "stock": 3
+     },
+     {
+      "id": 30,
+      "sku": "ZX-003-10",
+      "color": "Cream",
+      "swatch": "oklch(0.94 0.03 85)",
+      "size": "XL",
+      "price": 1999,
+      "stock": 3
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "name": "Field Cargo Set",
+    "slug": "field-cargo",
+    "taxRate": 18,
+    "cat": "Men",
+    "catSlug": "men",
+    "sub": "Bottoms",
+    "subSlug": "bottoms",
+    "brand": "Urbane",
+    "brandSlug": "urbane",
+    "sku": "ZX-004-01",
+    "price": 2899,
+    "mrp": 3999,
+    "badge": null,
+    "featured": false,
+    "flash": null,
+    "catSlugs": [
+     "men",
+     "men-bottoms"
+    ],
+    "seoTitle": null,
+    "seoDesc": null,
+    "rating": 0,
+    "reviews": 0,
+    "stock": 199,
+    "sold": 1,
+    "createdAt": 1793950158849,
+    "img": "/demo/p4.jpg",
+    "gallery": [
+     "/demo/p4.jpg",
+     "/demo/p2.jpg",
+     "/demo/p6.jpg"
+    ],
+    "videos": [],
+    "colors": [
+     "Olive",
+     "Grey"
+    ],
+    "sizes": [
+     "XS",
+     "S",
+     "M",
+     "L",
+     "XL"
+    ],
+    "specs": [
+     [
+      "Material",
+      "Cotton twill"
+     ],
+     [
+      "Care",
+      "Gentle machine wash cold, dry flat"
+     ]
+    ],
+    "desc": "Relaxed cargos with a matching belt, roomy pockets and a tapered leg.",
+    "variants": [
+     {
+      "id": 31,
+      "sku": "ZX-004-01",
+      "color": "Olive",
+      "swatch": "oklch(0.45 0.06 120)",
+      "size": "XS",
+      "price": 2899,
+      "stock": 19
+     },
+     {
+      "id": 32,
+      "sku": "ZX-004-02",
+      "color": "Olive",
+      "swatch": "oklch(0.45 0.06 120)",
+      "size": "S",
+      "price": 2899,
+      "stock": 20
+     },
+     {
+      "id": 33,
+      "sku": "ZX-004-03",
+      "color": "Olive",
+      "swatch": "oklch(0.45 0.06 120)",
+      "size": "M",
+      "price": 2899,
+      "stock": 20
+     },
+     {
+      "id": 34,
+      "sku": "ZX-004-04",
+      "color": "Olive",
+      "swatch": "oklch(0.45 0.06 120)",
+      "size": "L",
+      "price": 2899,
+      "stock": 20
+     },
+     {
+      "id": 35,
+      "sku": "ZX-004-05",
+      "color": "Olive",
+      "swatch": "oklch(0.45 0.06 120)",
+      "size": "XL",
+      "price": 2899,
+      "stock": 20
+     },
+     {
+      "id": 36,
+      "sku": "ZX-004-06",
+      "color": "Grey",
+      "swatch": "oklch(0.7 0 0)",
+      "size": "XS",
+      "price": 2899,
+      "stock": 20
+     },
+     {
+      "id": 37,
+      "sku": "ZX-004-07",
+      "color": "Grey",
+      "swatch": "oklch(0.7 0 0)",
+      "size": "S",
+      "price": 2899,
+      "stock": 20
+     },
+     {
+      "id": 38,
+      "sku": "ZX-004-08",
+      "color": "Grey",
+      "swatch": "oklch(0.7 0 0)",
+      "size": "M",
+      "price": 2899,
+      "stock": 20
+     },
+     {
+      "id": 39,
+      "sku": "ZX-004-09",
+      "color": "Grey",
+      "swatch": "oklch(0.7 0 0)",
+      "size": "L",
+      "price": 2899,
+      "stock": 20
+     },
+     {
+      "id": 40,
+      "sku": "ZX-004-10",
+      "color": "Grey",
+      "swatch": "oklch(0.7 0 0)",
+      "size": "XL",
+      "price": 2899,
+      "stock": 20
+     }
+    ]
+   },
+   {
+    "id": 5,
+    "name": "Sky Cropped Denim",
+    "slug": "sky-denim",
+    "taxRate": 5,
+    "cat": "Women",
+    "catSlug": "women",
+    "sub": "Jackets",
+    "subSlug": "jackets",
+    "brand": "Solace",
+    "brandSlug": "solace",
+    "sku": "ZX-005-01",
+    "price": 2299,
+    "mrp": 3299,
+    "badge": null,
+    "featured": false,
+    "flash": null,
+    "catSlugs": [
+     "women",
+     "women-jackets"
+    ],
+    "seoTitle": null,
+    "seoDesc": null,
+    "rating": 0,
+    "reviews": 0,
+    "stock": 89,
+    "sold": 1,
+    "createdAt": 1793690958864,
+    "img": "/demo/p5.jpg",
+    "gallery": [
+     "/demo/p5.jpg",
+     "/demo/p3.jpg",
+     "/demo/p1.jpg"
+    ],
+    "videos": [],
+    "colors": [
+     "Light Wash",
+     "Indigo"
+    ],
+    "sizes": [
+     "XS",
+     "S",
+     "M",
+     "L",
+     "XL"
+    ],
+    "specs": [
+     [
+      "Material",
+      "Cotton denim"
+     ],
+     [
+      "Care",
+      "Gentle machine wash cold, dry flat"
+     ]
+    ],
+    "desc": "A cropped denim jacket in a washed finish, with a boxy fit that works over dresses and knits.",
+    "variants": [
+     {
+      "id": 41,
+      "sku": "ZX-005-01",
+      "color": "Light Wash",
+      "swatch": "oklch(0.75 0.06 240)",
+      "size": "XS",
+      "price": 2299,
+      "stock": 8
+     },
+     {
+      "id": 42,
+      "sku": "ZX-005-02",
+      "color": "Light Wash",
+      "swatch": "oklch(0.75 0.06 240)",
+      "size": "S",
+      "price": 2299,
+      "stock": 9
+     },
+     {
+      "id": 43,
+      "sku": "ZX-005-03",
+      "color": "Light Wash",
+      "swatch": "oklch(0.75 0.06 240)",
+      "size": "M",
+      "price": 2299,
+      "stock": 9
+     },
+     {
+      "id": 44,
+      "sku": "ZX-005-04",
+      "color": "Light Wash",
+      "swatch": "oklch(0.75 0.06 240)",
+      "size": "L",
+      "price": 2299,
+      "stock": 9
+     },
+     {
+      "id": 45,
+      "sku": "ZX-005-05",
+      "color": "Light Wash",
+      "swatch": "oklch(0.75 0.06 240)",
+      "size": "XL",
+      "price": 2299,
+      "stock": 9
+     },
+     {
+      "id": 46,
+      "sku": "ZX-005-06",
+      "color": "Indigo",
+      "swatch": "oklch(0.4 0.1 260)",
+      "size": "XS",
+      "price": 2299,
+      "stock": 9
+     },
+     {
+      "id": 47,
+      "sku": "ZX-005-07",
+      "color": "Indigo",
+      "swatch": "oklch(0.4 0.1 260)",
+      "size": "S",
+      "price": 2299,
+      "stock": 9
+     },
+     {
+      "id": 48,
+      "sku": "ZX-005-08",
+      "color": "Indigo",
+      "swatch": "oklch(0.4 0.1 260)",
+      "size": "M",
+      "price": 2299,
+      "stock": 9
+     },
+     {
+      "id": 49,
+      "sku": "ZX-005-09",
+      "color": "Indigo",
+      "swatch": "oklch(0.4 0.1 260)",
+      "size": "L",
+      "price": 2299,
+      "stock": 9
+     },
+     {
+      "id": 50,
+      "sku": "ZX-005-10",
+      "color": "Indigo",
+      "swatch": "oklch(0.4 0.1 260)",
+      "size": "XL",
+      "price": 2299,
+      "stock": 9
+     }
+    ]
+   },
+   {
+    "id": 6,
+    "name": "Camel Wool Overcoat",
+    "slug": "camel-coat",
+    "taxRate": 18,
+    "cat": "Men",
+    "catSlug": "men",
+    "sub": "Jackets",
+    "subSlug": "jackets",
+    "brand": "Nordwell",
+    "brandSlug": "nordwell",
+    "sku": "ZX-006-01",
+    "price": 6499,
+    "mrp": 8999,
+    "badge": null,
+    "featured": false,
+    "flash": null,
+    "catSlugs": [
+     "men",
+     "men-jackets"
+    ],
+    "seoTitle": null,
+    "seoDesc": null,
+    "rating": 0,
+    "reviews": 0,
+    "stock": 59,
+    "sold": 1,
+    "createdAt": 1793431758883,
+    "img": "/demo/p6.jpg",
+    "gallery": [
+     "/demo/p6.jpg",
+     "/demo/p4.jpg",
+     "/demo/p2.jpg"
+    ],
+    "videos": [],
+    "colors": [
+     "Camel",
+     "Charcoal"
+    ],
+    "sizes": [
+     "XS",
+     "S",
+     "M",
+     "L",
+     "XL"
+    ],
+    "specs": [
+     [
+      "Material",
+      "Wool blend"
+     ],
+     [
+      "Care",
+      "Gentle machine wash cold, dry flat"
+     ]
+    ],
+    "desc": "A long, single-breasted overcoat with a soft shoulder. Made to go over a knit or a suit.",
+    "variants": [
+     {
+      "id": 51,
+      "sku": "ZX-006-01",
+      "color": "Camel",
+      "swatch": "oklch(0.68 0.09 65)",
+      "size": "XS",
+      "price": 6499,
+      "stock": 5
+     },
+     {
+      "id": 52,
+      "sku": "ZX-006-02",
+      "color": "Camel",
+      "swatch": "oklch(0.68 0.09 65)",
+      "size": "S",
+      "price": 6499,
+      "stock": 6
+     },
+     {
+      "id": 53,
+      "sku": "ZX-006-03",
+      "color": "Camel",
+      "swatch": "oklch(0.68 0.09 65)",
+      "size": "M",
+      "price": 6499,
+      "stock": 6
+     },
+     {
+      "id": 54,
+      "sku": "ZX-006-04",
+      "color": "Camel",
+      "swatch": "oklch(0.68 0.09 65)",
+      "size": "L",
+      "price": 6499,
+      "stock": 6
+     },
+     {
+      "id": 55,
+      "sku": "ZX-006-05",
+      "color": "Camel",
+      "swatch": "oklch(0.68 0.09 65)",
+      "size": "XL",
+      "price": 6499,
+      "stock": 6
+     },
+     {
+      "id": 56,
+      "sku": "ZX-006-06",
+      "color": "Charcoal",
+      "swatch": "oklch(0.3 0 0)",
+      "size": "XS",
+      "price": 6499,
+      "stock": 6
+     },
+     {
+      "id": 57,
+      "sku": "ZX-006-07",
+      "color": "Charcoal",
+      "swatch": "oklch(0.3 0 0)",
+      "size": "S",
+      "price": 6499,
+      "stock": 6
+     },
+     {
+      "id": 58,
+      "sku": "ZX-006-08",
+      "color": "Charcoal",
+      "swatch": "oklch(0.3 0 0)",
+      "size": "M",
+      "price": 6499,
+      "stock": 6
+     },
+     {
+      "id": 59,
+      "sku": "ZX-006-09",
+      "color": "Charcoal",
+      "swatch": "oklch(0.3 0 0)",
+      "size": "L",
+      "price": 6499,
+      "stock": 6
+     },
+     {
+      "id": 60,
+      "sku": "ZX-006-10",
+      "color": "Charcoal",
+      "swatch": "oklch(0.3 0 0)",
+      "size": "XL",
+      "price": 6499,
+      "stock": 6
+     }
+    ]
+   }
+  ],
+  "coupons": [
+   {
+    "code": "ZEN10",
+    "title": "10% off your order",
+    "min": 0,
+    "type": "pct",
+    "value": 10,
+    "categories": [],
+    "firstOrderOnly": false,
+    "expires": "2027-06-23"
+   }
+  ],
+  "content": {
+   "sections": [
+    {
+     "type": "hero",
+     "title": "Opening banner",
+     "page": "Homepage",
+     "visible": true,
+     "position": 0,
+     "config": {
+      "tag": "New Season · AW26",
+      "heading": "Wear the season *boldly.*",
+      "text": "Curated fashion from 50+ brands, crafted to last and designed to stand out.",
+      "cta": "Shop collection →",
+      "link": "/shop",
+      "cta2": "Our story",
+      "link2": "/about",
+      "photo": "",
+      "noteTop": "Trending now",
+      "note": "Utility Outerwear",
+      "numbers": [
+       {
+        "value": "100K+",
+        "label": "Happy customers"
+       },
+       {
+        "value": "50+",
+        "label": "Brands"
+       },
+       {
+        "value": "15+",
+        "label": "Countries"
+       }
+      ]
+     }
+    },
+    {
+     "type": "new-arrivals",
+     "title": "New arrivals",
+     "page": "Homepage",
+     "visible": true,
+     "position": 1,
+     "config": {
+      "heading": "New arrivals",
+      "cta": "View all →",
+      "link": "/shop"
+     }
+    },
+    {
+     "type": "about-top",
+     "title": "Our story",
+     "page": "About page",
+     "visible": true,
+     "position": 2,
+     "config": {
+      "tag": "Our story",
+      "heading": "Fashion for a *better* tomorrow.",
+      "text": "We believe the things you wear should feel good, last longer, and reflect who you are. Zentrix brings together independent labels and everyday essentials in one thoughtful edit.",
+      "cta": "Explore the collection →",
+      "link": "/shop",
+      "photo": "",
+      "numbers": [
+       {
+        "value": "2019",
+        "label": "Founded"
+       },
+       {
+        "value": "100K+",
+        "label": "Happy customers"
+       },
+       {
+        "value": "50+",
+        "label": "Curated brands"
+       },
+       {
+        "value": "15+",
+        "label": "Countries reached"
+       }
+      ]
+     }
+    },
+    {
+     "type": "about-values",
+     "title": "Our values",
+     "page": "About page",
+     "visible": true,
+     "position": 3,
+     "config": {
+      "tag": "What guides us",
+      "heading": "Our values",
+      "values": [
+       {
+        "icon": "✦",
+        "title": "Thoughtful curation",
+        "text": "A considered collection from labels that care about the details."
+       },
+       {
+        "icon": "♡",
+        "title": "Customer first",
+        "text": "Helpful service, honest product information, and easy-to-find support."
+       },
+       {
+        "icon": "↻",
+        "title": "Wear it longer",
+        "text": "Timeless styles and practical care guidance, chosen to go beyond one season."
+       }
+      ]
+     }
+    },
+    {
+     "type": "about-end",
+     "title": "Closing banner",
+     "page": "About page",
+     "visible": true,
+     "position": 4,
+     "config": {
+      "heading": "Find your next favorite.",
+      "text": "A little more considered. A lot more you.",
+      "cta": "Shop Zentrix",
+      "link": "/shop"
+     }
+    },
+    {
+     "type": "footer",
+     "title": "Footer text",
+     "page": "Footer",
+     "visible": true,
+     "position": 5,
+     "config": {
+      "tagline": "Fashion for a better tomorrow.",
+      "copyright": "© 2026 Zentrix. All rights reserved."
+     }
+    }
+   ],
+   "banners": [],
+   "nav": {
+    "header": [
+     {
+      "label": "Home",
+      "href": "/",
+      "children": []
+     },
+     {
+      "label": "Shop",
+      "href": "/shop",
+      "children": []
+     },
+     {
+      "label": "Brands",
+      "href": "/brands",
+      "children": []
+     },
+     {
+      "label": "Saved",
+      "href": "/saved",
+      "children": []
+     },
+     {
+      "label": "About",
+      "href": "/about",
+      "children": []
+     },
+     {
+      "label": "Help",
+      "href": "/faq",
+      "children": []
+     }
+    ],
+    "footer": [
+     {
+      "label": "Shop",
+      "href": "/shop",
+      "children": [
+       {
+        "label": "Women",
+        "href": "/shop"
+       },
+       {
+        "label": "Men",
+        "href": "/shop"
+       },
+       {
+        "label": "All brands",
+        "href": "/brands"
+       },
+       {
+        "label": "Saved items",
+        "href": "/saved"
+       }
+      ]
+     },
+     {
+      "label": "Help",
+      "href": "/faq",
+      "children": [
+       {
+        "label": "FAQs",
+        "href": "/faq"
+       },
+       {
+        "label": "Track order",
+        "href": "/tracking"
+       },
+       {
+        "label": "Find a store",
+        "href": "/stores"
+       },
+       {
+        "label": "Report an issue",
+        "href": "/report-issue"
+       }
+      ]
+     },
+     {
+      "label": "Company",
+      "href": "/about",
+      "children": [
+       {
+        "label": "About us",
+        "href": "/about"
+       },
+       {
+        "label": "Contact us",
+        "href": "/contact"
+       },
+       {
+        "label": "Shipping",
+        "href": "/policy/shipping"
+       },
+       {
+        "label": "Returns",
+        "href": "/policy/returns"
+       }
+      ]
+     }
+    ]
+   },
+   "pages": [
+    {
+     "slug": "faq",
+     "title": "Frequently asked questions",
+     "content": "Q: How do I place an order?\nA: Choose a product, pick a size and colour, add it to your bag and follow the checkout steps. You don't need an account.\n\nQ: Where can I track my order?\nA: Open Track in the header and enter your order number and the email you ordered with.\n\nQ: What payment methods can I use?\nA: Card, UPI, net banking, wallets and cash on delivery. Online payments are in test mode for now, so nothing is charged.\n\nQ: How do returns work?\nA: Unworn items with their tags can be returned within 7 days of delivery. Start a return from the Track page once your order arrives.\n\nQ: Can I change or cancel an order?\nA: You can cancel until it ships, from the Track page. To change an address, contact us as soon as you can.\n\nQ: How can I contact support?\nA: Use the contact form. You'll get a ticket number so you can follow the reply.",
+     "updatedAt": 1798183758981,
+     "seoTitle": null,
+     "seoDesc": null
+    },
+    {
+     "slug": "shipping",
+     "title": "Shipping & delivery",
+     "content": "Delivery options and timing for your Zentrix order.\n\n## Delivery coverage\n\nWe deliver across India.\n\n## Delivery timelines\n\nStandard delivery takes 3–5 business days and express delivery 1–2 business days.\n\n## Shipping charges\n\nStandard delivery is free when your order is ₹999 or more after discounts, and ₹99 below that. Express is ₹149 and same day is ₹249.\n\n## Order tracking\n\nFollow every step on the Track page with your order number and email.",
+     "updatedAt": 1798183758992,
+     "seoTitle": null,
+     "seoDesc": null
+    },
+    {
+     "slug": "returns",
+     "title": "Returns & refunds",
+     "content": "A clear, simple return experience is part of a good purchase.\n\n## Return eligibility\n\nUnworn items with their original tags can be returned within 7 days of delivery.\n\n## How to request a return\n\nFind your order on the Track page and choose Return. We'll arrange a pickup.\n\n## Refunds\n\nRefunds go back to the way you paid once we've checked the item. Cash on delivery orders are refunded by bank transfer.\n\n## Damaged or incorrect items\n\nUse Report an issue with your order number and tell us what went wrong.",
+     "updatedAt": 1798183759003,
+     "seoTitle": null,
+     "seoDesc": null
+    },
+    {
+     "slug": "payments",
+     "title": "Payment & security",
+     "content": "How paying works at Zentrix.\n\n## Supported methods\n\nCard, UPI, net banking, wallets and cash on delivery.\n\n## Test mode\n\nOnline payments are simulated for now. We never ask for card numbers, UPI PINs or bank passwords.\n\n## Payment issues\n\nContact support with your order number and we'll look into it.",
+     "updatedAt": 1798183759014,
+     "seoTitle": null,
+     "seoDesc": null
+    },
+    {
+     "slug": "privacy",
+     "title": "Privacy policy",
+     "content": "What we keep and why.\n\n## Your order\n\nWhen you order we store your name, contact details, address and what you bought, so we can deliver it and handle returns.\n\n## On your device\n\nYour bag and saved items are kept in this browser.\n\n## Payments\n\nWe don't ask for or store payment details.\n\n## Your choices\n\nContact us to see, correct or delete your details. We keep order records as long as tax law requires.",
+     "updatedAt": 1798183759028,
+     "seoTitle": null,
+     "seoDesc": null
+    },
+    {
+     "slug": "terms",
+     "title": "Terms & conditions",
+     "content": "The rules for shopping with Zentrix.\n\n## Orders\n\nAn order is confirmed when you see an order number. We may cancel an order if an item is out of stock or its price was clearly wrong.\n\n## Product information\n\nWe describe products as accurately as we can. Colours can look different on different screens.\n\n## Contact\n\nQuestions about these terms? Use the contact page.",
+     "updatedAt": 1798183759040,
+     "seoTitle": null,
+     "seoDesc": null
+    },
+    {
+     "slug": "warranty",
+     "title": "Warranty information",
+     "content": "What to do if something isn't right.\n\n## Making a claim\n\nKeep your order number and contact us with a description and photos.\n\n## Exclusions\n\nNormal wear, alterations and washing against the care label aren't covered.",
+     "updatedAt": 1798183759050,
+     "seoTitle": null,
+     "seoDesc": null
+    },
+    {
+     "slug": "accessibility",
+     "title": "Accessibility statement",
+     "content": "We want the store to be usable by as many people as possible.\n\n## Our commitment\n\nWe use clear headings, labels, keyboard controls and reduced motion where your device asks for it.\n\n## Feedback\n\nIf something is hard to use, tell us through the contact page.",
+     "updatedAt": 1798183759061,
+     "seoTitle": null,
+     "seoDesc": null
+    },
+    {
+     "slug": "cookies",
+     "title": "Cookie preferences",
+     "content": "We only use what the store needs to work.\n\n## Essential storage\n\nYour bag and saved items are kept in this browser.\n\n## Optional cookies\n\nWe don't use advertising or tracking cookies.",
+     "updatedAt": 1798183759073,
+     "seoTitle": null,
+     "seoDesc": null
+    }
+   ],
+   "seo": {
+    "title": "Zentrix",
+    "description": "Knitwear, jackets, dresses and denim. Free delivery over ₹999.",
+    "ogImage": "",
+    "robots": "index,follow"
+   },
+   "testimonials": []
+  },
+  "rules": [],
+  "zones": [
+   {
+    "id": 1,
+    "name": "All India",
+    "regions": [
+     "*"
+    ],
+    "methods": [
+     {
+      "id": 1,
+      "name": "Standard delivery",
+      "minDays": 3,
+      "maxDays": 5,
+      "rate": 99,
+      "freeAbove": 999,
+      "codAllowed": true
+     },
+     {
+      "id": 2,
+      "name": "Express delivery",
+      "minDays": 1,
+      "maxDays": 2,
+      "rate": 149,
+      "freeAbove": null,
+      "codAllowed": true
+     },
+     {
+      "id": 3,
+      "name": "Same day delivery",
+      "minDays": 0,
+      "maxDays": 0,
+      "rate": 249,
+      "freeAbove": null,
+      "codAllowed": false
+     }
+    ]
+   }
+  ],
+  "store": {
+   "name": "Zentrix",
+   "tagline": "Everyday layers, considered",
+   "company": "Zentrix Retail (demo)",
+   "email": "help@zentrix.example",
+   "phone": "+91 80 4000 3000",
+   "address": "100 Feet Road, Indiranagar, Bengaluru 560038",
+   "orderPrefix": "ZX",
+   "colors": {
+    "brand1": "#F4581C",
+    "brand2": "#F7A23B",
+    "mid": "#E9E1D6"
+   },
+   "socials": [
+    [
+     "Instagram",
+     "https://instagram.com/"
+    ],
+    [
+     "Facebook",
+     "https://facebook.com/"
+    ],
+    [
+     "X",
+     "https://x.com/"
+    ],
+    [
+     "YouTube",
+     "https://youtube.com/"
+    ]
+   ],
+   "announcement": "Free delivery over ₹999 · 10% off with ZEN10",
+   "features": [
+    "content",
+    "locations",
+    "newsletter"
+   ]
+  },
+  "checkout": {
+   "codEnabled": true,
+   "codMaxOrder": 10000,
+   "codFee": 0,
+   "freeShippingAbove": 999,
+   "standardFee": 99,
+   "expressFee": 99,
+   "scheduledFee": 29,
+   "returnDays": 7,
+   "minOrder": 0,
+   "freeShippingAfterDiscount": true,
+   "exchangeDays": 7,
+   "guestCheckout": true,
+   "pointsEnabled": false,
+   "pointsPer100": 5,
+   "maxPointsPct": 50,
+   "gstEnabled": true,
+   "taxRate": 18
+  },
+  "at": 1798314072571
+ },
+ "/locations": [
+  {
+   "id": 1,
+   "name": "Zentrix — Indiranagar",
+   "city": "Bengaluru",
+   "address": "100 Feet Road, Indiranagar, Bengaluru",
+   "hours": "10:00 am – 9:00 pm",
+   "phone": null
+  },
+  {
+   "id": 2,
+   "name": "Zentrix — Koramangala",
+   "city": "Bengaluru",
+   "address": "Forum Road, Koramangala, Bengaluru",
+   "hours": "10:00 am – 9:00 pm",
+   "phone": null
+  },
+  {
+   "id": 3,
+   "name": "Zentrix — Whitefield",
+   "city": "Bengaluru",
+   "address": "Main Road, Whitefield, Bengaluru",
+   "hours": "10:00 am – 9:00 pm",
+   "phone": null
+  }
+ ]
+}

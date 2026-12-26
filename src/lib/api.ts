@@ -13,6 +13,14 @@ export class ApiError extends Error {
 const OFFLINE = "We can't reach the store right now. Please try again in a moment.";
 
 export async function call<T>(path: string, body?: unknown): Promise<T> {
+  if (import.meta.env.SSR) {
+    const { DEMO, demoAnswer } = await import("./demo");
+    if (DEMO) {
+      const { status, data } = demoAnswer(path, body === undefined ? "GET" : "POST", body);
+      if (status !== 200) throw new ApiError((data as { error: string }).error, status);
+      return data as T;
+    }
+  }
   let response: Response;
   try {
     const init: RequestInit =
